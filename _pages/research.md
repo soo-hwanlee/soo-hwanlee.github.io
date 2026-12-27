@@ -86,9 +86,9 @@ author_profile: true
 
 ### Papers
 
-- Accepted \| Do LLMs know how to handle negation in Korean?: NPI licensing and restrictions on negation. _Journal of Cognitive Science_. (with C. Lee and G-H. Shin)
-- Accepted \| Do LLMs reason like humans? Evidence from acceptability ratings in Korean active and passive constructions. _Proceedings of PACLIC 40_. (with C. Lee and G-H. Shin)
-- 2026 \| Open-access dataset on acceptability ratings of Korean clausal constructions by humans and GPT models. _Proceedings of LREC 2026_. (with G-H. Shin and C. Lee) [[link](https://doi.org/10.63317/2icd7h29b849)]
+- Accepted \| Do LLMs know how to handle negation in Korean?: NPI licensing and restrictions on negation. _Journal of Cognitive Science_. (with C. Lee and G.-H. Shin)
+- Accepted \| Do LLMs reason like humans? Evidence from acceptability ratings in Korean active and passive constructions. _Proceedings of PACLIC 40_. (with C. Lee and G.-H. Shin)
+- 2026 \| Open-access dataset on acceptability ratings of Korean clausal constructions by humans and GPT models. _Proceedings of LREC 2026_. (with G.-H. Shin and C. Lee) [[link](https://doi.org/10.63317/2icd7h29b849)]
 - 2026 \| Probability versus prompting: Language model performance on dependencies beyond English. _Studies in Linguistics_. (with S. Wang) [[link](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003335082)]
 - 2023 \| Do language models know how to be polite?. _Proceedings of SCiL 2023_. (with S. Wang) [[link](https://openpublishing.library.umass.edu/scil/article/id/972/)]
 - 2023 \| Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models. _Transactions on Machine Learning Research (TMLR)_. (with various authors) [[link](https://openreview.net/pdf?id=uyTL5Bvosj)]
